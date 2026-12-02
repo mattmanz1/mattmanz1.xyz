@@ -1,0 +1,24 @@
+@font-face {
+ font-family: commodore64;
+ src: url("./Commodore64.ttf")
+}
+body {
+  background-color: #00033C;
+  font-family: commodore64;
+  color: #009D4A
+}
+p {
+  color: #009D4A;
+}
+h1 {
+  color :#009D4A;
+}
+a {
+  color: #009D4A;
+}
+a:hover {
+  color: #0AFF52;
+}
+a:active {
+  color: #009D4A;
+}

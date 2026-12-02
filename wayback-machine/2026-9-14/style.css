@@ -1,0 +1,101 @@
+@font-face {
+ font-family: commodore64;
+ src: url("./Commodore64.ttf");
+}
+
+:root {
+	--color1: black;
+}
+
+* {
+  image-rendering: pixelated;
+}
+
+
+body {
+  background-color: #00033C;
+  font-family: commodore64;
+  color: #009D4A;
+  margin: 15px;
+  background:url(./steambeam-background-render.gif) center no-repeat;
+  image-rendering: pixelated;
+  background-size: cover;
+  height: calc(100vh -30px);
+  padding:0;
+  background-attachment: fixed;
+}
+
+#pfp-box {
+  display: block;
+  position: absolute;
+  background-color: var(--color1);
+  padding: 5px;
+  width: 15vw;
+  height: 17vw;
+}
+
+#pfp {
+  width: 100%;
+}
+
+p {
+  color: #009D4A;
+}
+h1 {
+  color :#009D4A;
+}
+a {
+  color: #009D4A;
+}
+a:hover {
+  color: #0AFF52;
+}
+a:active {
+  color: #009D4A;
+}
+
+#top, #bottom, #left, #right {
+  background: black;
+  position: fixed;
+}
+
+#left, #right {
+  top: 0; bottom: 0;
+  width: 15px;
+}
+#left { left: 0; }
+#right { right: 0; }
+		
+#top, #bottom {
+  left: 0; right: 0;
+  height: 15px;
+}
+
+#top { top: 0; }
+#bottom {
+	bottom: 0; 
+}
+
+#logo {
+	display: block;
+	margin: auto;
+	width: 65%;
+}
+header {
+	width: 100%;
+}
+
+.mid-scroll {
+  width: 65%;
+  margin: auto;
+  background-color: black;
+}
+
+
+
+
+
+
+
+
+
